@@ -45,3 +45,11 @@ Bad example: "Optional: Ever heard about Koalas? [Link to the start page of some
 
 Better option: "**Bonus content**: The following libraries are alternatives to what we've covered so far, but going into details for each of them is out of scope for this course. For your next project, it might be beneficial that you've at least heard the names: [Link1], [Link2]"
 
+## Video Guidelines
+* Use a fun, generic, blurry background (no brands please)
+* Share a fresh single incognito window to avoid sharing personal screens like messaging, news, email, tabs, and bookmarks
+* When showing Databricks:
+  * log in prior to the recording in order to avoid showing your personal log-in information
+  * mask (post-production) your personal user information (especially if it contains an email with a domain)
+  * mask (post-production) the workspaces drop down menu as to protect the identity of others (especially if you're an admin and can see the workspaces of others)
+* Upload to the Data Derp Youtube channel
